@@ -11,6 +11,8 @@
  * Board the train to travel to a particular segment
  * New contributors/ones without a starting description do not appear on the map, but exist as valid places to jump off the train (written as unlisted station, gap between trains, etc.)
 
+Is this inspired by the movie Inception: "You're waiting for a train, a train that will take you far away...."? -- ~papa
+
 # **Interrogation Room Setting**
 
  * Each story providing a different description of a previous event
