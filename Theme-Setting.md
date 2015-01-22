@@ -13,6 +13,24 @@
 
 _COMMENT: Is this inspired by the movie Inception: "You're waiting for a train, a train that will take you far away...."? -- ~papa_
 
+# **Abandoned Underground Railway**
+ * As above, the twine is set on a transit system where each station can be created by one / many contributors
+ * The splash page is an a manually or auto-generated ASCII map of the twine in the style of real world metro maps
+ * The metro system is mysteriously lit and the single train is mysteriously functioning
+ * Each station can be as discrete or connected as the creator wishes and can take on all sorts of different themes, the only requirement is that it leads back to a platform giving access to the other stations
+ * Some stations can start blocked off and require some action in another location to allow access - this can be a good driver for collaborating
+ * The reason for the character ending up on the abandoned railway can be oblique and slowly revealed during the exploration which could provide a nice narrative through-line
+ * This also allows different time periods to be explored - one station could house a crashed space ship, another one the ruins of an ancient civilization
+
+ * Some references / inspiration:
+ * * [Abandoned Underground stations](http://www.abandonedstations.org.uk/)
+ * * Metro maps:
+ * * * [Ghost stations of the Underground](http://usvsth3m.co.uk/images/ghost-tube-map-large.jpg)
+ * * * [Prague](http://www.prague.net/gallery/different-topics/images/schema_metro.jpg)
+ * * * [Zagreb](http://easteuropeangateway.com/web_images/tram-map-zagreb.jpg)
+ * * * [Bangkok](http://people.reed.edu/~reyn/Bangkokrail.jpg)
+ * * * [Sao Paulo](http://www.brazilmycountry.com/image-files/sao-paulo-metro-subway-map-new.gif)
+
 # **Interrogation Room Setting**
 
  * Each story providing a different description of a previous event
