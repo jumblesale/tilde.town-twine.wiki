@@ -23,13 +23,13 @@ _COMMENT: Is this inspired by the movie Inception: "You're waiting for a train, 
  * This also allows different time periods to be explored - one station could house a crashed space ship, another one the ruins of an ancient civilization
 
  * Some references / inspiration:
- ** [Abandoned Underground stations](http://www.abandonedstations.org.uk/)
- ** Metro maps:
- *** [Ghost stations of the Underground](http://usvsth3m.co.uk/images/ghost-tube-map-large.jpg)
- *** [Prague](http://www.prague.net/gallery/different-topics/images/schema_metro.jpg)
- *** [Zagreb](http://easteuropeangateway.com/web_images/tram-map-zagreb.jpg)
- *** [Bangkok](http://people.reed.edu/~reyn/Bangkokrail.jpg)
- *** [Sao Paulo](http://www.brazilmycountry.com/image-files/sao-paulo-metro-subway-map-new.gif)
+     * [Abandoned Underground stations](http://www.abandonedstations.org.uk/)
+     * Metro maps:
+         * [Ghost stations of the Underground](http://usvsth3m.co.uk/images/ghost-tube-map-large.jpg)
+         * [Prague](http://www.prague.net/gallery/different-topics/images/schema_metro.jpg)
+         * [Zagreb](http://easteuropeangateway.com/web_images/tram-map-zagreb.jpg)
+         * [Bangkok](http://people.reed.edu/~reyn/Bangkokrail.jpg)
+         * [Sao Paulo](http://www.brazilmycountry.com/image-files/sao-paulo-metro-subway-map-new.gif)
 
 # **Interrogation Room Setting**
 
