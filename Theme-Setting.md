@@ -13,6 +13,8 @@
 
 _COMMENT: Is this inspired by the movie Inception: "You're waiting for a train, a train that will take you far away...."? -- ~papa_
 
+* _No, it came out of a discussion for possible ways to use the subway station I implemented as part of the metaverse. -- ~endorphant_
+
 # **Abandoned Underground Railway**
  * As above, the twine is set on a transit system where each station can be created by one / many contributors
  * The splash page is an a manually or auto-generated ASCII map of the twine in the style of real world metro maps
@@ -30,6 +32,10 @@ _COMMENT: Is this inspired by the movie Inception: "You're waiting for a train, 
          * [Zagreb](http://easteuropeangateway.com/web_images/tram-map-zagreb.jpg)
          * [Bangkok](http://people.reed.edu/~reyn/Bangkokrail.jpg)
          * [Sao Paulo](http://www.brazilmycountry.com/image-files/sao-paulo-metro-subway-map-new.gif)
+
+ * Possible way to implement character creation: player has to apply for a 'travel permit', which means selecting some options that could either be used as just flavor, or slightly change the flow of the stories
+
+_I'm really excited about this setting! --~endorphant_
 
 # **Interrogation Room Setting**
 
