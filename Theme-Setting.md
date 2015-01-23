@@ -34,6 +34,8 @@ _COMMENT: Is this inspired by the movie Inception: "You're waiting for a train, 
          * [Sao Paulo](http://www.brazilmycountry.com/image-files/sao-paulo-metro-subway-map-new.gif)
 
  * Possible way to implement character creation: player has to apply for a 'travel permit', which means selecting some options that could either be used as just flavor, or slightly change the flow of the stories
+ * World Bleed: the main station/hub area changes slightly whenever you return to it from doing things in one of the worlds/branches/whatever 
+      * _I'm exeperimenting with this already; I added a few lines to my subway station passage so every time you visit one of the other contributors' starting passages, a little bit of that world leaks back to the platform.
 
 _I'm really excited about this setting! --~endorphant_
 
