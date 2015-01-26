@@ -4,9 +4,11 @@ Below is a list of topics I think the tutorial should cover. Feedback and sugges
 
 1. Joining the Team: creating ttitt directory and first "Hello, World!" twee file, and running build.py
 2. Basic passages and links.
-3. Passage markup
-4. Object passages and inventory system
-5. Custom styling
-6. Macros
+3. IF writing style
+4. ...-startDescription passage
+5. Object passages and inventory system
+6. Passage markup
+7. Custom styling
+8. Macros (macros were broken as of 2015/1/26 - cut if not fixed)
 
 Watch the TTiTT Web page to see the tutorial develop.
